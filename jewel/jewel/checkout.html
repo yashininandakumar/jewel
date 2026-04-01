@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout - Klyra Jewels</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <section class="checkout-page">
+    <div class="checkout-container">
+      <a href="cart.html" class="back-link">← Back to Cart</a>
+
+      <h1 class="checkout-title">Checkout</h1>
+
+      <div class="order-summary">
+        <h3>Order Summary</h3>
+        <div class="summary-item">
+          <span>Golden Hoop Earrings x 2</span>
+          <span>₹1598</span>
+        </div>
+        <div class="summary-item">
+          <span>Pearl Drop Earrings x 1</span>
+          <span>₹999</span>
+        </div>
+        <div class="summary-total">
+          <span>Total</span>
+          <span>₹2597</span>
+        </div>
+      </div>
+
+      <form class="checkout-form">
+        <input type="text" placeholder="Full Name" required />
+        <input type="tel" placeholder="Phone Number" required />
+        <input type="email" placeholder="Email Address" required />
+        <textarea placeholder="Shipping Address" required></textarea>
+
+        <select required>
+          <option value="">Select Payment Method</option>
+          <option value="Cash on Delivery">Cash on Delivery</option>
+          <option value="UPI">UPI</option>
+          <option value="Card Payment">Card Payment</option>
+        </select>
+
+        <a href="success.html" class="place-order-btn">Place Order</a>
+      </form>
+    </div>
+  </section>
+
+</body>
+</html>

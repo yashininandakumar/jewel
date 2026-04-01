@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Klyra Jewels | Cart</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body onload="updateNavbarUser(); loadCart();">
+
+  <header class="header">
+    <div class="logo">Klyra Jewels</div>
+    <nav class="navbar">
+      <a href="index.html">Home</a>
+      <a href="index.html#about">About</a>
+      
+      <a href="index.html#contact">Contact</a>
+      <a href="login.html">Login</a>
+      <a href="signup.html">Signup</a>
+      <a href="cart.html" class="cart-btn">Cart</a>
+    </nav>
+  </header>
+
+  <section class="cart-section">
+    <h1>Your Shopping Cart</h1>
+    <div id="cartItems"></div>
+    <h2 id="cartTotal">Total: ₹0</h2>
+    <a href="checkout.html" class="btn">Proceed to Checkout</a>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 Klyra.com</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
